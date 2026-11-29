@@ -47,5 +47,13 @@ describe('parseSettings', () => {
     it.each(['', 'extreme', 'EASY'])('omits difficulty for "%s"', (difficulty) => {
       expect(parseSettings({ ...empty, difficulty })).not.toHaveProperty('difficulty');
     });
+
+    it.each([
+      ['EASY', 'easy'],
+      ['Medium', 'medium'],
+      ['HarD', 'hard'],
+    ])('converts difficulty %s to lowercase %s', (difficulty, expected) => {
+      expect(parseSettings({ ...empty, difficulty }).difficulty).toBe(expected);
+    });
   });
 });
