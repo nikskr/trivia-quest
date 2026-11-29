@@ -44,7 +44,7 @@ describe('parseSettings', () => {
       expect(parseSettings({ ...empty, difficulty }).difficulty).toBe(difficulty);
     });
 
-    it.each(['', 'extreme', 'EASY'])('omits difficulty for "%s"', (difficulty) => {
+    it.each(['', 'extreme'])('omits difficulty for "%s"', (difficulty) => {
       expect(parseSettings({ ...empty, difficulty })).not.toHaveProperty('difficulty');
     });
 

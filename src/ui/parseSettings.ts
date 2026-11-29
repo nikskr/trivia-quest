@@ -38,8 +38,10 @@ export function parseSettings(values: SettingsFormValues): QuizSettings {
     settings.category = category;
   }
 
-  if (isDifficulty(values.difficulty)) {
-    settings.difficulty = values.difficulty;
+  const difficulty = values.difficulty.toLocaleLowerCase();
+
+  if (isDifficulty(difficulty)) {
+    settings.difficulty = difficulty;
   }
 
   return settings;
