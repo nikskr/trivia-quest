@@ -24,4 +24,4 @@ As Participant A, I was primarily responsible for API integration, question proc
 
 ## 4. Interview
 
-- **Interview record:** [Google](https://drive.google.com/drive)
+- **Interview record:** [Google](https://drive.google.com/file/d/1ZPL7BDa1AJFuvfWXu2xDVX8p75xePGRB/)
